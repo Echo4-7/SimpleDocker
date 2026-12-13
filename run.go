@@ -16,6 +16,7 @@ import (
 */
 func Run(tty bool, cmd string) {
 	parent := container.NewParentProcess(tty, cmd)
+	// 启动子进程
 	if err := parent.Start(); err != nil {
 		log.Error(err)
 	}
